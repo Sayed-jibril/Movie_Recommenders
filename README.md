@@ -20,7 +20,7 @@ A content-based movie recommendation application that represents film metadata u
 ### Architecture
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="Movie Recommendation Architecture" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="Movie Recommendation Architecture" width="100%" />
 </div>
 
 ---
